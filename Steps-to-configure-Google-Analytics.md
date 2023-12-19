@@ -33,4 +33,4 @@ To configure Google Analytics, you will need three values: `GA_PROPERTY_ID`, `GA
 
 That's it! You now have Google Analytics in your dashboard!
 
-<img alt="Google Analytics Dashboard" src="https://github.com/therealsujitk/web-app-vibrance/assets/60378235/159ab5a5-88c2-4876-863b-09269fb0e784" width="800">
+<img alt="Dashboard" src="https://github.com/therealsujitk/web-app-vibrance/assets/60378235/3187579e-7c1f-47b6-92ce-fc802a9be7f2" width="800">
