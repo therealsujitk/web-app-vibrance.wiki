@@ -1,1 +1,1 @@
-Welcome to the web-app-vibrance wiki!
+Welcome to the Vibrance wiki!
